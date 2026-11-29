@@ -1,0 +1,125 @@
+{
+  "format": "bladeflow-pack",
+  "version": 1,
+  "name": "聊天定制示例 · 三款新刀光",
+  "effects": [
+    {
+      "id": "chat.starry-fireflies",
+      "name": "星空流萤",
+      "category": "聊天定制",
+      "style": "ribbon",
+      "color": "#81DFC9",
+      "secondary": "#FFF1A4",
+      "width": 12,
+      "life": 650,
+      "particles": 1.1,
+      "particleLife": 1400,
+      "shape": "image",
+      "texture": "textures/star.png",
+      "particleSize": 6,
+      "speed": 24,
+      "gravity": -6,
+      "spin": 30,
+      "core": 0.08,
+      "layers": [
+        {
+          "color": "#B5A1FF",
+          "width": 2.6,
+          "opacity": 0.09
+        },
+        {
+          "color": "primary",
+          "width": 0.65,
+          "offset": -3,
+          "opacity": 0.85,
+          "wave": 2,
+          "frequency": 0.8
+        },
+        {
+          "color": "secondary",
+          "width": 0.4,
+          "offset": 3,
+          "opacity": 0.8,
+          "wave": -2,
+          "frequency": 0.8
+        }
+      ]
+    },
+    {
+      "id": "chat.rose-rain",
+      "name": "玫瑰花雨",
+      "category": "聊天定制",
+      "style": "ribbon",
+      "color": "#F7A4CC",
+      "secondary": "#FFE7F1",
+      "width": 13,
+      "life": 700,
+      "particles": 1.2,
+      "shape": "petal",
+      "particleSize": 7,
+      "particleLife": 1500,
+      "gravity": 38,
+      "speed": 26,
+      "spin": 150,
+      "core": 0.12,
+      "layers": [
+        {
+          "color": "primary",
+          "width": 2,
+          "opacity": 0.12
+        },
+        {
+          "color": "primary",
+          "width": 0.6,
+          "offset": -3,
+          "opacity": 0.9
+        },
+        {
+          "color": "secondary",
+          "width": 0.4,
+          "offset": 3,
+          "opacity": 0.7
+        }
+      ]
+    },
+    {
+      "id": "chat.jade-twin-flame",
+      "name": "青焰双锋",
+      "category": "聊天定制",
+      "style": "ribbon",
+      "color": "#59F6BF",
+      "secondary": "#9AD5FF",
+      "width": 10,
+      "life": 470,
+      "particles": 0.7,
+      "shape": "diamond",
+      "particleSize": 4,
+      "gravity": -80,
+      "spin": 120,
+      "core": 0,
+      "layers": [
+        {
+          "color": "primary",
+          "width": 0.55,
+          "offset": -5,
+          "opacity": 0.95,
+          "wave": 2,
+          "frequency": 1.2
+        },
+        {
+          "color": "secondary",
+          "width": 0.55,
+          "offset": 5,
+          "opacity": 0.95,
+          "wave": -2,
+          "frequency": 1.2
+        },
+        {
+          "color": "primary",
+          "width": 3,
+          "opacity": 0.08
+        }
+      ]
+    }
+  ]
+}

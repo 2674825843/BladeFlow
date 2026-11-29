@@ -1,0 +1,2087 @@
+{
+  "format": "bladeflow-pack",
+  "version": 1,
+  "name": "内置刀光收藏",
+  "effects": [
+    {
+      "id": "builtin.base.0",
+      "name": "青锋",
+      "style": "blade",
+      "color": "#70F4CE",
+      "secondary": "#A7CCFF",
+      "shape": "circle",
+      "width": 12,
+      "life": 450,
+      "glow": 0.8,
+      "particles": 1.1,
+      "particleLife": 900,
+      "particleSize": 5,
+      "speed": 40,
+      "gravity": 25,
+      "spin": 75,
+      "core": 0.18,
+      "taper": 0.87,
+      "category": "扩展·基础",
+      "description": "扩展主题（非原版资源）。原始六款基础刀光，支持调节与收藏。"
+    },
+    {
+      "id": "builtin.base.1",
+      "name": "流焰",
+      "style": "fire",
+      "color": "#FF993D",
+      "secondary": "#FF335E",
+      "shape": "circle",
+      "width": 16,
+      "life": 450,
+      "glow": 0.8,
+      "particles": 1.1,
+      "particleLife": 650,
+      "particleSize": 4,
+      "speed": 60,
+      "gravity": -160,
+      "spin": 75,
+      "core": 0.18,
+      "taper": 0.87,
+      "category": "扩展·基础",
+      "description": "扩展主题（非原版资源）。原始六款基础刀光，支持调节与收藏。"
+    },
+    {
+      "id": "builtin.base.2",
+      "name": "霜雪",
+      "style": "snow",
+      "color": "#B5EDFF",
+      "secondary": "#FFFFFF",
+      "shape": "snow",
+      "width": 9,
+      "life": 550,
+      "glow": 0.8,
+      "particles": 1.7,
+      "particleLife": 900,
+      "particleSize": 4,
+      "speed": 40,
+      "gravity": 75,
+      "spin": 50,
+      "core": 0.18,
+      "taper": 0.87,
+      "category": "扩展·基础",
+      "description": "扩展主题（非原版资源）。原始六款基础刀光，支持调节与收藏。"
+    },
+    {
+      "id": "builtin.base.3",
+      "name": "星河",
+      "style": "star",
+      "color": "#BBA0FF",
+      "secondary": "#FFE59B",
+      "shape": "star",
+      "width": 12,
+      "life": 450,
+      "glow": 0.8,
+      "particles": 1.1,
+      "particleLife": 900,
+      "particleSize": 5,
+      "speed": 40,
+      "gravity": 25,
+      "spin": 75,
+      "core": 0.18,
+      "taper": 0.87,
+      "category": "扩展·基础",
+      "description": "扩展主题（非原版资源）。原始六款基础刀光，支持调节与收藏。"
+    },
+    {
+      "id": "builtin.base.4",
+      "name": "雷切",
+      "style": "lightning",
+      "color": "#92BAFF",
+      "secondary": "#D7ABFF",
+      "shape": "spark",
+      "width": 8,
+      "life": 260,
+      "glow": 0.8,
+      "particles": 0.5,
+      "particleLife": 900,
+      "particleSize": 3,
+      "speed": 40,
+      "gravity": 25,
+      "spin": 75,
+      "core": 0.18,
+      "taper": 0.87,
+      "category": "扩展·基础",
+      "description": "扩展主题（非原版资源）。原始六款基础刀光，支持调节与收藏。"
+    },
+    {
+      "id": "builtin.base.5",
+      "name": "虹刃",
+      "style": "rainbow",
+      "color": "#70F4CE",
+      "secondary": "#A7CCFF",
+      "shape": "circle",
+      "width": 12,
+      "life": 450,
+      "glow": 0.8,
+      "particles": 1.1,
+      "particleLife": 900,
+      "particleSize": 5,
+      "speed": 40,
+      "gravity": 25,
+      "spin": 75,
+      "core": 0.18,
+      "taper": 0.87,
+      "category": "扩展·基础",
+      "description": "扩展主题（非原版资源）。原始六款基础刀光，支持调节与收藏。",
+      "layers": [
+        {
+          "color": "rainbow",
+          "width": 1.5,
+          "opacity": 0.17
+        },
+        {
+          "color": "primary",
+          "width": 0.65,
+          "opacity": 0.85,
+          "offset": -3,
+          "wave": 1.8,
+          "frequency": 0.9
+        },
+        {
+          "color": "secondary",
+          "width": 0.55,
+          "opacity": 0.85,
+          "offset": 3,
+          "wave": -1.5,
+          "frequency": 0.9
+        }
+      ],
+      "palette": [
+        "#FF7C9D",
+        "#FFB66D",
+        "#FFF083",
+        "#8CE5BA",
+        "#80CDFF",
+        "#B99CFF",
+        "#EF9CDB"
+      ]
+    },
+    {
+      "id": "builtin.theme.01",
+      "name": "原始刀锋",
+      "style": "blade",
+      "color": "#A6DAFF",
+      "secondary": "#FFFFFF",
+      "shape": "spark",
+      "width": 12,
+      "life": 450,
+      "glow": 0.8,
+      "particles": 1.1,
+      "particleLife": 900,
+      "particleSize": 5,
+      "speed": 40,
+      "gravity": 25,
+      "spin": 75,
+      "core": 0.18,
+      "taper": 0.87,
+      "category": "扩展·忍者主题·复刻",
+      "description": "扩展主题（非原版资源）。独立绘制的主题视觉效果，不是从游戏提取的原版素材。"
+    },
+    {
+      "id": "builtin.theme.02",
+      "name": "闪亮红刃",
+      "style": "neon",
+      "color": "#FF355F",
+      "secondary": "#FFA0AA",
+      "shape": "diamond",
+      "width": 12,
+      "life": 450,
+      "glow": 0.8,
+      "particles": 1.1,
+      "particleLife": 900,
+      "particleSize": 5,
+      "speed": 40,
+      "gravity": 25,
+      "spin": 75,
+      "core": 0.12,
+      "taper": 0.87,
+      "category": "扩展·忍者主题·复刻",
+      "description": "扩展主题（非原版资源）。独立绘制的主题视觉效果，不是从游戏提取的原版素材。",
+      "layers": [
+        {
+          "color": "primary",
+          "width": 3.5,
+          "opacity": 0.06
+        },
+        {
+          "color": "secondary",
+          "width": 1.8,
+          "opacity": 0.24
+        },
+        {
+          "color": "primary",
+          "width": 0.85,
+          "opacity": 0.95
+        }
+      ]
+    },
+    {
+      "id": "builtin.theme.03",
+      "name": "彩虹之刃",
+      "style": "rainbow",
+      "color": "#FF6DAA",
+      "secondary": "#A8EDFF",
+      "shape": "star",
+      "width": 12,
+      "life": 450,
+      "glow": 0.8,
+      "particles": 1.1,
+      "particleLife": 900,
+      "particleSize": 5,
+      "speed": 40,
+      "gravity": 25,
+      "spin": 75,
+      "core": 0.18,
+      "taper": 0.87,
+      "category": "扩展·忍者主题·复刻",
+      "description": "扩展主题（非原版资源）。独立绘制的主题视觉效果，不是从游戏提取的原版素材。",
+      "layers": [
+        {
+          "color": "rainbow",
+          "width": 1.5,
+          "opacity": 0.17
+        },
+        {
+          "color": "primary",
+          "width": 0.65,
+          "opacity": 0.85,
+          "offset": -3,
+          "wave": 1.8,
+          "frequency": 0.9
+        },
+        {
+          "color": "secondary",
+          "width": 0.55,
+          "opacity": 0.85,
+          "offset": 3,
+          "wave": -1.5,
+          "frequency": 0.9
+        }
+      ],
+      "palette": [
+        "#FF7C9D",
+        "#FFB66D",
+        "#FFF083",
+        "#8CE5BA",
+        "#80CDFF",
+        "#B99CFF",
+        "#EF9CDB"
+      ]
+    },
+    {
+      "id": "builtin.theme.04",
+      "name": "蝴蝶之舞",
+      "style": "ribbon",
+      "color": "#DD91FF",
+      "secondary": "#FFE3A1",
+      "shape": "butterfly",
+      "width": 12,
+      "life": 450,
+      "glow": 0.8,
+      "particles": 1.1,
+      "particleLife": 1100,
+      "particleSize": 8,
+      "speed": 32,
+      "gravity": 25,
+      "spin": 35,
+      "core": 0.18,
+      "taper": 0.87,
+      "category": "扩展·忍者主题·复刻",
+      "description": "扩展主题（非原版资源）。独立绘制的主题视觉效果，不是从游戏提取的原版素材。",
+      "layers": [
+        {
+          "color": "primary",
+          "width": 1.5,
+          "opacity": 0.17
+        },
+        {
+          "color": "primary",
+          "width": 0.65,
+          "opacity": 0.85,
+          "offset": -3,
+          "wave": 1.8,
+          "frequency": 0.9
+        },
+        {
+          "color": "secondary",
+          "width": 0.55,
+          "opacity": 0.85,
+          "offset": 3,
+          "wave": -1.5,
+          "frequency": 0.9
+        }
+      ]
+    },
+    {
+      "id": "builtin.theme.05",
+      "name": "烈焰之刃",
+      "style": "fire",
+      "color": "#FF9B27",
+      "secondary": "#FF3F22",
+      "shape": "spark",
+      "width": 16,
+      "life": 450,
+      "glow": 0.8,
+      "particles": 1.1,
+      "particleLife": 650,
+      "particleSize": 4,
+      "speed": 60,
+      "gravity": -160,
+      "spin": 75,
+      "core": 0.18,
+      "taper": 0.87,
+      "category": "扩展·忍者主题·复刻",
+      "description": "扩展主题（非原版资源）。独立绘制的主题视觉效果，不是从游戏提取的原版素材。"
+    },
+    {
+      "id": "builtin.theme.06",
+      "name": "寒冰之刃",
+      "style": "snow",
+      "color": "#90E5FF",
+      "secondary": "#FFFFFF",
+      "shape": "snow",
+      "width": 9,
+      "life": 550,
+      "glow": 0.8,
+      "particles": 1.7,
+      "particleLife": 900,
+      "particleSize": 4,
+      "speed": 40,
+      "gravity": 75,
+      "spin": 50,
+      "core": 0.18,
+      "taper": 0.87,
+      "category": "扩展·忍者主题·复刻",
+      "description": "扩展主题（非原版资源）。独立绘制的主题视觉效果，不是从游戏提取的原版素材。"
+    },
+    {
+      "id": "builtin.theme.07",
+      "name": "闪电霹雳",
+      "style": "lightning",
+      "color": "#A0BFFF",
+      "secondary": "#DDC5FF",
+      "shape": "spark",
+      "width": 8,
+      "life": 260,
+      "glow": 0.8,
+      "particles": 0.5,
+      "particleLife": 900,
+      "particleSize": 3,
+      "speed": 40,
+      "gravity": 25,
+      "spin": 75,
+      "core": 0.18,
+      "taper": 0.87,
+      "category": "扩展·忍者主题·复刻",
+      "description": "扩展主题（非原版资源）。独立绘制的主题视觉效果，不是从游戏提取的原版素材。"
+    },
+    {
+      "id": "builtin.theme.08",
+      "name": "暗影之刃",
+      "style": "neon",
+      "color": "#9D61E8",
+      "secondary": "#5B37A5",
+      "shape": "smoke",
+      "width": 12,
+      "life": 450,
+      "glow": 0.8,
+      "particles": 1.1,
+      "particleLife": 900,
+      "particleSize": 5,
+      "speed": 40,
+      "gravity": 25,
+      "spin": 75,
+      "core": 0.12,
+      "taper": 0.87,
+      "category": "扩展·忍者主题·复刻",
+      "description": "扩展主题（非原版资源）。独立绘制的主题视觉效果，不是从游戏提取的原版素材。",
+      "layers": [
+        {
+          "color": "primary",
+          "width": 3.5,
+          "opacity": 0.06
+        },
+        {
+          "color": "secondary",
+          "width": 1.8,
+          "opacity": 0.24
+        },
+        {
+          "color": "primary",
+          "width": 0.85,
+          "opacity": 0.95
+        }
+      ]
+    },
+    {
+      "id": "builtin.theme.09",
+      "name": "像素爱心",
+      "style": "pixel",
+      "color": "#FF81BB",
+      "secondary": "#FFD0E4",
+      "shape": "heart",
+      "width": 10,
+      "life": 420,
+      "glow": 0.8,
+      "particles": 1.1,
+      "particleLife": 900,
+      "particleSize": 4,
+      "speed": 40,
+      "gravity": 25,
+      "spin": 0,
+      "core": 0,
+      "taper": 0.87,
+      "category": "扩展·忍者主题·复刻",
+      "description": "扩展主题（非原版资源）。独立绘制的主题视觉效果，不是从游戏提取的原版素材。"
+    },
+    {
+      "id": "builtin.theme.10",
+      "name": "青竹之刃",
+      "style": "ribbon",
+      "color": "#97D75B",
+      "secondary": "#D8F5A3",
+      "shape": "leaf",
+      "width": 12,
+      "life": 450,
+      "glow": 0.8,
+      "particles": 1.1,
+      "particleLife": 900,
+      "particleSize": 5,
+      "speed": 40,
+      "gravity": 25,
+      "spin": 75,
+      "core": 0.18,
+      "taper": 0.87,
+      "category": "扩展·忍者主题·复刻",
+      "description": "扩展主题（非原版资源）。独立绘制的主题视觉效果，不是从游戏提取的原版素材。",
+      "layers": [
+        {
+          "color": "primary",
+          "width": 1.5,
+          "opacity": 0.17
+        },
+        {
+          "color": "primary",
+          "width": 0.65,
+          "opacity": 0.85,
+          "offset": -3,
+          "wave": 1.8,
+          "frequency": 0.9
+        },
+        {
+          "color": "secondary",
+          "width": 0.55,
+          "opacity": 0.85,
+          "offset": 3,
+          "wave": -1.5,
+          "frequency": 0.9
+        }
+      ]
+    },
+    {
+      "id": "builtin.theme.11",
+      "name": "水墨毛笔",
+      "style": "ink",
+      "color": "#201D29",
+      "secondary": "#5E5669",
+      "shape": "smoke",
+      "width": 21,
+      "life": 450,
+      "glow": 0,
+      "particles": 0.6,
+      "particleLife": 900,
+      "particleSize": 7,
+      "speed": 10,
+      "gravity": 5,
+      "spin": 75,
+      "core": 0,
+      "taper": 0.4,
+      "category": "扩展·忍者主题·复刻",
+      "description": "扩展主题（非原版资源）。独立绘制的主题视觉效果，不是从游戏提取的原版素材。"
+    },
+    {
+      "id": "builtin.theme.12",
+      "name": "公主之刃",
+      "style": "ribbon",
+      "color": "#FF96CB",
+      "secondary": "#FFE5AD",
+      "shape": "heart",
+      "width": 12,
+      "life": 450,
+      "glow": 0.8,
+      "particles": 1.1,
+      "particleLife": 900,
+      "particleSize": 5,
+      "speed": 40,
+      "gravity": 25,
+      "spin": 75,
+      "core": 0.18,
+      "taper": 0.87,
+      "category": "扩展·忍者主题·复刻",
+      "description": "扩展主题（非原版资源）。独立绘制的主题视觉效果，不是从游戏提取的原版素材。",
+      "layers": [
+        {
+          "color": "primary",
+          "width": 1.5,
+          "opacity": 0.17
+        },
+        {
+          "color": "primary",
+          "width": 0.65,
+          "opacity": 0.85,
+          "offset": -3,
+          "wave": 1.8,
+          "frequency": 0.9
+        },
+        {
+          "color": "secondary",
+          "width": 0.55,
+          "opacity": 0.85,
+          "offset": 3,
+          "wave": -1.5,
+          "frequency": 0.9
+        }
+      ]
+    },
+    {
+      "id": "builtin.theme.13",
+      "name": "彗星之刃",
+      "style": "comet",
+      "color": "#9EDEFF",
+      "secondary": "#FFFFFF",
+      "shape": "star",
+      "width": 12,
+      "life": 450,
+      "glow": 0.8,
+      "particles": 1.1,
+      "particleLife": 900,
+      "particleSize": 5,
+      "speed": 40,
+      "gravity": 25,
+      "spin": 75,
+      "core": 0.18,
+      "taper": 0.87,
+      "category": "扩展·忍者主题·复刻",
+      "description": "扩展主题（非原版资源）。独立绘制的主题视觉效果，不是从游戏提取的原版素材。"
+    },
+    {
+      "id": "builtin.theme.14",
+      "name": "钢琴之刃",
+      "style": "dashed",
+      "color": "#EBEDFF",
+      "secondary": "#9CA1BF",
+      "shape": "note",
+      "width": 13,
+      "life": 450,
+      "glow": 0.8,
+      "particles": 1.1,
+      "particleLife": 900,
+      "particleSize": 7,
+      "speed": 20,
+      "gravity": -25,
+      "spin": 15,
+      "core": 0,
+      "taper": 0.87,
+      "category": "扩展·忍者主题·复刻",
+      "description": "扩展主题（非原版资源）。独立绘制的主题视觉效果，不是从游戏提取的原版素材。",
+      "layers": [
+        {
+          "color": "primary",
+          "width": 1,
+          "opacity": 0.95,
+          "dash": 12
+        },
+        {
+          "color": "secondary",
+          "width": 0.45,
+          "opacity": 0.9,
+          "offset": 4,
+          "dash": 10
+        }
+      ]
+    },
+    {
+      "id": "builtin.theme.15",
+      "name": "岩石之刃",
+      "style": "dashed",
+      "color": "#B7A393",
+      "secondary": "#E9D7BE",
+      "shape": "polygon",
+      "width": 13,
+      "life": 450,
+      "glow": 0.8,
+      "particles": 1.1,
+      "particleLife": 900,
+      "particleSize": 5,
+      "speed": 40,
+      "gravity": 25,
+      "spin": 75,
+      "core": 0,
+      "taper": 0.87,
+      "category": "扩展·忍者主题·复刻",
+      "description": "扩展主题（非原版资源）。独立绘制的主题视觉效果，不是从游戏提取的原版素材。",
+      "layers": [
+        {
+          "color": "primary",
+          "width": 1,
+          "opacity": 0.95,
+          "dash": 12
+        },
+        {
+          "color": "secondary",
+          "width": 0.45,
+          "opacity": 0.9,
+          "offset": 4,
+          "dash": 10
+        }
+      ],
+      "polygon": [
+        0,
+        -1,
+        1,
+        -0.2,
+        0.6,
+        0.9,
+        -0.6,
+        0.8,
+        -1,
+        -0.3
+      ]
+    },
+    {
+      "id": "builtin.theme.16",
+      "name": "爆竹之刃",
+      "style": "fire",
+      "color": "#FF3434",
+      "secondary": "#FFE27B",
+      "shape": "square",
+      "width": 16,
+      "life": 450,
+      "glow": 0.8,
+      "particles": 1.1,
+      "particleLife": 650,
+      "particleSize": 4,
+      "speed": 60,
+      "gravity": -160,
+      "spin": 75,
+      "core": 0.18,
+      "taper": 0.87,
+      "category": "扩展·忍者主题·复刻",
+      "description": "扩展主题（非原版资源）。独立绘制的主题视觉效果，不是从游戏提取的原版素材。"
+    },
+    {
+      "id": "builtin.theme.17",
+      "name": "派对时光",
+      "style": "rainbow",
+      "color": "#FF6CDA",
+      "secondary": "#FFF096",
+      "shape": "square",
+      "width": 12,
+      "life": 450,
+      "glow": 0.8,
+      "particles": 1.1,
+      "particleLife": 900,
+      "particleSize": 5,
+      "speed": 40,
+      "gravity": 25,
+      "spin": 75,
+      "core": 0.18,
+      "taper": 0.87,
+      "category": "扩展·忍者主题·复刻",
+      "description": "扩展主题（非原版资源）。独立绘制的主题视觉效果，不是从游戏提取的原版素材。",
+      "layers": [
+        {
+          "color": "rainbow",
+          "width": 1.5,
+          "opacity": 0.17
+        },
+        {
+          "color": "primary",
+          "width": 0.65,
+          "opacity": 0.85,
+          "offset": -3,
+          "wave": 1.8,
+          "frequency": 0.9
+        },
+        {
+          "color": "secondary",
+          "width": 0.55,
+          "opacity": 0.85,
+          "offset": 3,
+          "wave": -1.5,
+          "frequency": 0.9
+        }
+      ],
+      "palette": [
+        "#FF7C9D",
+        "#FFB66D",
+        "#FFF083",
+        "#8CE5BA",
+        "#80CDFF",
+        "#B99CFF",
+        "#EF9CDB"
+      ]
+    },
+    {
+      "id": "builtin.theme.18",
+      "name": "熔岩之刃",
+      "style": "fire",
+      "color": "#FF681F",
+      "secondary": "#F9B84A",
+      "shape": "diamond",
+      "width": 16,
+      "life": 450,
+      "glow": 0.8,
+      "particles": 1.1,
+      "particleLife": 650,
+      "particleSize": 4,
+      "speed": 60,
+      "gravity": -160,
+      "spin": 75,
+      "core": 0.18,
+      "taper": 0.87,
+      "category": "扩展·忍者主题·复刻",
+      "description": "扩展主题（非原版资源）。独立绘制的主题视觉效果，不是从游戏提取的原版素材。"
+    },
+    {
+      "id": "builtin.theme.19",
+      "name": "踏云之刃",
+      "style": "comet",
+      "color": "#F3F4FF",
+      "secondary": "#B0D2FF",
+      "shape": "smoke",
+      "width": 12,
+      "life": 450,
+      "glow": 0.8,
+      "particles": 1.1,
+      "particleLife": 900,
+      "particleSize": 5,
+      "speed": 40,
+      "gravity": 25,
+      "spin": 75,
+      "core": 0.18,
+      "taper": 0.87,
+      "category": "扩展·忍者主题·复刻",
+      "description": "扩展主题（非原版资源）。独立绘制的主题视觉效果，不是从游戏提取的原版素材。"
+    },
+    {
+      "id": "builtin.theme.20",
+      "name": "秋日阵风",
+      "style": "ribbon",
+      "color": "#EE9E49",
+      "secondary": "#BF5B32",
+      "shape": "leaf",
+      "width": 12,
+      "life": 450,
+      "glow": 0.8,
+      "particles": 1.1,
+      "particleLife": 900,
+      "particleSize": 5,
+      "speed": 40,
+      "gravity": 25,
+      "spin": 75,
+      "core": 0.18,
+      "taper": 0.87,
+      "category": "扩展·忍者主题·复刻",
+      "description": "扩展主题（非原版资源）。独立绘制的主题视觉效果，不是从游戏提取的原版素材。",
+      "layers": [
+        {
+          "color": "primary",
+          "width": 1.5,
+          "opacity": 0.17
+        },
+        {
+          "color": "primary",
+          "width": 0.65,
+          "opacity": 0.85,
+          "offset": -3,
+          "wave": 1.8,
+          "frequency": 0.9
+        },
+        {
+          "color": "secondary",
+          "width": 0.55,
+          "opacity": 0.85,
+          "offset": 3,
+          "wave": -1.5,
+          "frequency": 0.9
+        }
+      ]
+    },
+    {
+      "id": "builtin.theme.21",
+      "name": "皂泡之刃",
+      "style": "bubble",
+      "color": "#AEECFF",
+      "secondary": "#F4D6FF",
+      "shape": "bubble",
+      "width": 10,
+      "life": 600,
+      "glow": 0.8,
+      "particles": 1.1,
+      "particleLife": 1300,
+      "particleSize": 8,
+      "speed": 20,
+      "gravity": -20,
+      "spin": 0,
+      "core": 0,
+      "taper": 0.87,
+      "category": "扩展·忍者主题·复刻",
+      "description": "扩展主题（非原版资源）。独立绘制的主题视觉效果，不是从游戏提取的原版素材。"
+    },
+    {
+      "id": "builtin.theme.22",
+      "name": "流水之刃",
+      "style": "ribbon",
+      "color": "#70C5FA",
+      "secondary": "#BDF4FF",
+      "shape": "circle",
+      "width": 12,
+      "life": 450,
+      "glow": 0.8,
+      "particles": 1.1,
+      "particleLife": 900,
+      "particleSize": 5,
+      "speed": 40,
+      "gravity": 25,
+      "spin": 75,
+      "core": 0.18,
+      "taper": 0.87,
+      "category": "扩展·忍者主题·复刻",
+      "description": "扩展主题（非原版资源）。独立绘制的主题视觉效果，不是从游戏提取的原版素材。",
+      "layers": [
+        {
+          "color": "primary",
+          "width": 1.5,
+          "opacity": 0.17
+        },
+        {
+          "color": "primary",
+          "width": 0.65,
+          "opacity": 0.85,
+          "offset": -3,
+          "wave": 1.8,
+          "frequency": 0.9
+        },
+        {
+          "color": "secondary",
+          "width": 0.55,
+          "opacity": 0.85,
+          "offset": 3,
+          "wave": -1.5,
+          "frequency": 0.9
+        }
+      ]
+    },
+    {
+      "id": "builtin.theme.23",
+      "name": "鎏金余烬",
+      "style": "fire",
+      "color": "#FFCC69",
+      "secondary": "#FFF1AF",
+      "shape": "spark",
+      "width": 16,
+      "life": 450,
+      "glow": 0.8,
+      "particles": 1.1,
+      "particleLife": 650,
+      "particleSize": 4,
+      "speed": 60,
+      "gravity": -160,
+      "spin": 75,
+      "core": 0.18,
+      "taper": 0.87,
+      "category": "扩展·忍者主题·复刻",
+      "description": "扩展主题（非原版资源）。独立绘制的主题视觉效果，不是从游戏提取的原版素材。"
+    },
+    {
+      "id": "builtin.theme.24",
+      "name": "极光之刃",
+      "style": "ribbon",
+      "color": "#6DEABA",
+      "secondary": "#B99AFF",
+      "shape": "star",
+      "width": 12,
+      "life": 450,
+      "glow": 0.8,
+      "particles": 1.1,
+      "particleLife": 900,
+      "particleSize": 5,
+      "speed": 40,
+      "gravity": 25,
+      "spin": 75,
+      "core": 0.18,
+      "taper": 0.87,
+      "category": "扩展·忍者主题·复刻",
+      "description": "扩展主题（非原版资源）。独立绘制的主题视觉效果，不是从游戏提取的原版素材。",
+      "layers": [
+        {
+          "color": "primary",
+          "width": 1.5,
+          "opacity": 0.17
+        },
+        {
+          "color": "primary",
+          "width": 0.65,
+          "opacity": 0.85,
+          "offset": -3,
+          "wave": 1.8,
+          "frequency": 0.9
+        },
+        {
+          "color": "secondary",
+          "width": 0.55,
+          "opacity": 0.85,
+          "offset": 3,
+          "wave": -1.5,
+          "frequency": 0.9
+        }
+      ]
+    },
+    {
+      "id": "builtin.theme.25",
+      "name": "樱花之刃",
+      "style": "ribbon",
+      "color": "#FFA5CC",
+      "secondary": "#FFC8E0",
+      "shape": "petal",
+      "width": 12,
+      "life": 450,
+      "glow": 0.8,
+      "particles": 1.1,
+      "particleLife": 1200,
+      "particleSize": 6,
+      "speed": 40,
+      "gravity": 45,
+      "spin": 160,
+      "core": 0.18,
+      "taper": 0.87,
+      "category": "扩展·忍者主题·复刻",
+      "description": "扩展主题（非原版资源）。独立绘制的主题视觉效果，不是从游戏提取的原版素材。",
+      "layers": [
+        {
+          "color": "primary",
+          "width": 1.5,
+          "opacity": 0.17
+        },
+        {
+          "color": "primary",
+          "width": 0.65,
+          "opacity": 0.85,
+          "offset": -3,
+          "wave": 1.8,
+          "frequency": 0.9
+        },
+        {
+          "color": "secondary",
+          "width": 0.55,
+          "opacity": 0.85,
+          "offset": 3,
+          "wave": -1.5,
+          "frequency": 0.9
+        }
+      ]
+    },
+    {
+      "id": "builtin.theme.26",
+      "name": "迪斯科之刃",
+      "style": "rainbow",
+      "color": "#FE79D9",
+      "secondary": "#B0FFF5",
+      "shape": "square",
+      "width": 12,
+      "life": 450,
+      "glow": 0.8,
+      "particles": 1.1,
+      "particleLife": 900,
+      "particleSize": 5,
+      "speed": 40,
+      "gravity": 25,
+      "spin": 75,
+      "core": 0.18,
+      "taper": 0.87,
+      "category": "扩展·忍者主题·复刻",
+      "description": "扩展主题（非原版资源）。独立绘制的主题视觉效果，不是从游戏提取的原版素材。",
+      "layers": [
+        {
+          "color": "rainbow",
+          "width": 1.5,
+          "opacity": 0.17
+        },
+        {
+          "color": "primary",
+          "width": 0.65,
+          "opacity": 0.85,
+          "offset": -3,
+          "wave": 1.8,
+          "frequency": 0.9
+        },
+        {
+          "color": "secondary",
+          "width": 0.55,
+          "opacity": 0.85,
+          "offset": 3,
+          "wave": -1.5,
+          "frequency": 0.9
+        }
+      ],
+      "palette": [
+        "#FF7C9D",
+        "#FFB66D",
+        "#FFF083",
+        "#8CE5BA",
+        "#80CDFF",
+        "#B99CFF",
+        "#EF9CDB"
+      ]
+    },
+    {
+      "id": "builtin.theme.27",
+      "name": "棉花糖",
+      "style": "ribbon",
+      "color": "#F7B3DD",
+      "secondary": "#AADFFF",
+      "shape": "heart",
+      "width": 12,
+      "life": 450,
+      "glow": 0.8,
+      "particles": 1.1,
+      "particleLife": 900,
+      "particleSize": 5,
+      "speed": 40,
+      "gravity": 25,
+      "spin": 75,
+      "core": 0.18,
+      "taper": 0.87,
+      "category": "扩展·忍者主题·复刻",
+      "description": "扩展主题（非原版资源）。独立绘制的主题视觉效果，不是从游戏提取的原版素材。",
+      "layers": [
+        {
+          "color": "primary",
+          "width": 1.5,
+          "opacity": 0.17
+        },
+        {
+          "color": "primary",
+          "width": 0.65,
+          "opacity": 0.85,
+          "offset": -3,
+          "wave": 1.8,
+          "frequency": 0.9
+        },
+        {
+          "color": "secondary",
+          "width": 0.55,
+          "opacity": 0.85,
+          "offset": 3,
+          "wave": -1.5,
+          "frequency": 0.9
+        }
+      ]
+    },
+    {
+      "id": "builtin.theme.28",
+      "name": "糖果手杖",
+      "style": "dashed",
+      "color": "#FF5668",
+      "secondary": "#FFFFFF",
+      "shape": "square",
+      "width": 13,
+      "life": 450,
+      "glow": 0.8,
+      "particles": 1.1,
+      "particleLife": 900,
+      "particleSize": 5,
+      "speed": 40,
+      "gravity": 25,
+      "spin": 75,
+      "core": 0,
+      "taper": 0.87,
+      "category": "扩展·忍者主题·复刻",
+      "description": "扩展主题（非原版资源）。独立绘制的主题视觉效果，不是从游戏提取的原版素材。",
+      "layers": [
+        {
+          "color": "primary",
+          "width": 1,
+          "opacity": 0.95,
+          "dash": 12
+        },
+        {
+          "color": "secondary",
+          "width": 0.45,
+          "opacity": 0.9,
+          "offset": 4,
+          "dash": 10
+        }
+      ]
+    },
+    {
+      "id": "builtin.theme.29",
+      "name": "圣诞冬青",
+      "style": "ribbon",
+      "color": "#8AD58B",
+      "secondary": "#F4515E",
+      "shape": "leaf",
+      "width": 12,
+      "life": 450,
+      "glow": 0.8,
+      "particles": 1.1,
+      "particleLife": 900,
+      "particleSize": 5,
+      "speed": 40,
+      "gravity": 25,
+      "spin": 75,
+      "core": 0.18,
+      "taper": 0.87,
+      "category": "扩展·忍者主题·复刻",
+      "description": "扩展主题（非原版资源）。独立绘制的主题视觉效果，不是从游戏提取的原版素材。",
+      "layers": [
+        {
+          "color": "primary",
+          "width": 1.5,
+          "opacity": 0.17
+        },
+        {
+          "color": "primary",
+          "width": 0.65,
+          "opacity": 0.85,
+          "offset": -3,
+          "wave": 1.8,
+          "frequency": 0.9
+        },
+        {
+          "color": "secondary",
+          "width": 0.55,
+          "opacity": 0.85,
+          "offset": 3,
+          "wave": -1.5,
+          "frequency": 0.9
+        }
+      ]
+    },
+    {
+      "id": "builtin.theme.30",
+      "name": "幽灵之刃",
+      "style": "neon",
+      "color": "#B5F6DE",
+      "secondary": "#C9E3FF",
+      "shape": "smoke",
+      "width": 12,
+      "life": 450,
+      "glow": 0.8,
+      "particles": 1.1,
+      "particleLife": 900,
+      "particleSize": 5,
+      "speed": 40,
+      "gravity": 25,
+      "spin": 75,
+      "core": 0.12,
+      "taper": 0.87,
+      "category": "扩展·忍者主题·复刻",
+      "description": "扩展主题（非原版资源）。独立绘制的主题视觉效果，不是从游戏提取的原版素材。",
+      "layers": [
+        {
+          "color": "primary",
+          "width": 3.5,
+          "opacity": 0.06
+        },
+        {
+          "color": "secondary",
+          "width": 1.8,
+          "opacity": 0.24
+        },
+        {
+          "color": "primary",
+          "width": 0.85,
+          "opacity": 0.95
+        }
+      ]
+    },
+    {
+      "id": "builtin.theme.31",
+      "name": "黄金巨龙",
+      "style": "ribbon",
+      "color": "#FFD169",
+      "secondary": "#FF843B",
+      "shape": "feather",
+      "width": 12,
+      "life": 450,
+      "glow": 0.8,
+      "particles": 1.1,
+      "particleLife": 900,
+      "particleSize": 5,
+      "speed": 40,
+      "gravity": 25,
+      "spin": 75,
+      "core": 0.18,
+      "taper": 0.87,
+      "category": "扩展·忍者主题·复刻",
+      "description": "扩展主题（非原版资源）。独立绘制的主题视觉效果，不是从游戏提取的原版素材。",
+      "layers": [
+        {
+          "color": "primary",
+          "width": 1.5,
+          "opacity": 0.17
+        },
+        {
+          "color": "primary",
+          "width": 0.65,
+          "opacity": 0.85,
+          "offset": -3,
+          "wave": 1.8,
+          "frequency": 0.9
+        },
+        {
+          "color": "secondary",
+          "width": 0.55,
+          "opacity": 0.85,
+          "offset": 3,
+          "wave": -1.5,
+          "frequency": 0.9
+        }
+      ]
+    },
+    {
+      "id": "builtin.theme.32",
+      "name": "黄金兔影",
+      "style": "comet",
+      "color": "#FAD16E",
+      "secondary": "#FFF4CF",
+      "shape": "crescent",
+      "width": 12,
+      "life": 450,
+      "glow": 0.8,
+      "particles": 1.1,
+      "particleLife": 900,
+      "particleSize": 5,
+      "speed": 40,
+      "gravity": 25,
+      "spin": 75,
+      "core": 0.18,
+      "taper": 0.87,
+      "category": "扩展·忍者主题·复刻",
+      "description": "扩展主题（非原版资源）。独立绘制的主题视觉效果，不是从游戏提取的原版素材。"
+    },
+    {
+      "id": "builtin.theme.33",
+      "name": "南瓜之夜",
+      "style": "neon",
+      "color": "#FF9A41",
+      "secondary": "#C68CFA",
+      "shape": "diamond",
+      "width": 12,
+      "life": 450,
+      "glow": 0.8,
+      "particles": 1.1,
+      "particleLife": 900,
+      "particleSize": 5,
+      "speed": 40,
+      "gravity": 25,
+      "spin": 75,
+      "core": 0.12,
+      "taper": 0.87,
+      "category": "扩展·忍者主题·复刻",
+      "description": "扩展主题（非原版资源）。独立绘制的主题视觉效果，不是从游戏提取的原版素材。",
+      "layers": [
+        {
+          "color": "primary",
+          "width": 3.5,
+          "opacity": 0.06
+        },
+        {
+          "color": "secondary",
+          "width": 1.8,
+          "opacity": 0.24
+        },
+        {
+          "color": "primary",
+          "width": 0.85,
+          "opacity": 0.95
+        }
+      ]
+    },
+    {
+      "id": "builtin.theme.34",
+      "name": "绚烂烟花",
+      "style": "rainbow",
+      "color": "#FF8DCC",
+      "secondary": "#FFE286",
+      "shape": "spark",
+      "width": 12,
+      "life": 450,
+      "glow": 0.8,
+      "particles": 1.1,
+      "particleLife": 900,
+      "particleSize": 5,
+      "speed": 40,
+      "gravity": 25,
+      "spin": 75,
+      "core": 0.18,
+      "taper": 0.87,
+      "category": "扩展·忍者主题·复刻",
+      "description": "扩展主题（非原版资源）。独立绘制的主题视觉效果，不是从游戏提取的原版素材。",
+      "layers": [
+        {
+          "color": "rainbow",
+          "width": 1.5,
+          "opacity": 0.17
+        },
+        {
+          "color": "primary",
+          "width": 0.65,
+          "opacity": 0.85,
+          "offset": -3,
+          "wave": 1.8,
+          "frequency": 0.9
+        },
+        {
+          "color": "secondary",
+          "width": 0.55,
+          "opacity": 0.85,
+          "offset": 3,
+          "wave": -1.5,
+          "frequency": 0.9
+        }
+      ],
+      "palette": [
+        "#FF7C9D",
+        "#FFB66D",
+        "#FFF083",
+        "#8CE5BA",
+        "#80CDFF",
+        "#B99CFF",
+        "#EF9CDB"
+      ]
+    },
+    {
+      "id": "builtin.theme.35",
+      "name": "幸运三叶草",
+      "style": "ribbon",
+      "color": "#7CE199",
+      "secondary": "#BCEBA4",
+      "shape": "clover",
+      "width": 12,
+      "life": 450,
+      "glow": 0.8,
+      "particles": 1.1,
+      "particleLife": 900,
+      "particleSize": 5,
+      "speed": 40,
+      "gravity": 25,
+      "spin": 75,
+      "core": 0.18,
+      "taper": 0.87,
+      "category": "扩展·忍者主题·复刻",
+      "description": "扩展主题（非原版资源）。独立绘制的主题视觉效果，不是从游戏提取的原版素材。",
+      "layers": [
+        {
+          "color": "primary",
+          "width": 1.5,
+          "opacity": 0.17
+        },
+        {
+          "color": "primary",
+          "width": 0.65,
+          "opacity": 0.85,
+          "offset": -3,
+          "wave": 1.8,
+          "frequency": 0.9
+        },
+        {
+          "color": "secondary",
+          "width": 0.55,
+          "opacity": 0.85,
+          "offset": 3,
+          "wave": -1.5,
+          "frequency": 0.9
+        }
+      ]
+    },
+    {
+      "id": "builtin.theme.36",
+      "name": "珍珠贝壳",
+      "style": "bubble",
+      "color": "#DFC7FE",
+      "secondary": "#BDF5FF",
+      "shape": "circle",
+      "width": 10,
+      "life": 600,
+      "glow": 0.8,
+      "particles": 1.1,
+      "particleLife": 1300,
+      "particleSize": 8,
+      "speed": 20,
+      "gravity": -20,
+      "spin": 0,
+      "core": 0,
+      "taper": 0.87,
+      "category": "扩展·忍者主题·复刻",
+      "description": "扩展主题（非原版资源）。独立绘制的主题视觉效果，不是从游戏提取的原版素材。"
+    },
+    {
+      "id": "builtin.theme.37",
+      "name": "幻影羽毛",
+      "style": "ribbon",
+      "color": "#C2B0FF",
+      "secondary": "#D7E7FF",
+      "shape": "feather",
+      "width": 12,
+      "life": 450,
+      "glow": 0.8,
+      "particles": 1.1,
+      "particleLife": 900,
+      "particleSize": 5,
+      "speed": 40,
+      "gravity": 25,
+      "spin": 75,
+      "core": 0.18,
+      "taper": 0.87,
+      "category": "扩展·原创幻想",
+      "description": "扩展主题（非原版资源）。独立绘制的主题视觉效果，不是从游戏提取的原版素材。",
+      "layers": [
+        {
+          "color": "primary",
+          "width": 1.5,
+          "opacity": 0.17
+        },
+        {
+          "color": "primary",
+          "width": 0.65,
+          "opacity": 0.85,
+          "offset": -3,
+          "wave": 1.8,
+          "frequency": 0.9
+        },
+        {
+          "color": "secondary",
+          "width": 0.55,
+          "opacity": 0.85,
+          "offset": 3,
+          "wave": -1.5,
+          "frequency": 0.9
+        }
+      ]
+    },
+    {
+      "id": "builtin.theme.38",
+      "name": "花瓣风暴",
+      "style": "ribbon",
+      "color": "#F8B0E1",
+      "secondary": "#FFE8F2",
+      "shape": "petal",
+      "width": 12,
+      "life": 450,
+      "glow": 0.8,
+      "particles": 1.1,
+      "particleLife": 1200,
+      "particleSize": 6,
+      "speed": 40,
+      "gravity": 45,
+      "spin": 160,
+      "core": 0.18,
+      "taper": 0.87,
+      "category": "扩展·原创幻想",
+      "description": "扩展主题（非原版资源）。独立绘制的主题视觉效果，不是从游戏提取的原版素材。",
+      "layers": [
+        {
+          "color": "primary",
+          "width": 1.5,
+          "opacity": 0.17
+        },
+        {
+          "color": "primary",
+          "width": 0.65,
+          "opacity": 0.85,
+          "offset": -3,
+          "wave": 1.8,
+          "frequency": 0.9
+        },
+        {
+          "color": "secondary",
+          "width": 0.55,
+          "opacity": 0.85,
+          "offset": 3,
+          "wave": -1.5,
+          "frequency": 0.9
+        }
+      ]
+    },
+    {
+      "id": "builtin.theme.39",
+      "name": "冰晶碎片",
+      "style": "snow",
+      "color": "#9CE2FF",
+      "secondary": "#E8F8FF",
+      "shape": "diamond",
+      "width": 9,
+      "life": 550,
+      "glow": 0.8,
+      "particles": 1.7,
+      "particleLife": 900,
+      "particleSize": 4,
+      "speed": 40,
+      "gravity": 75,
+      "spin": 50,
+      "core": 0.18,
+      "taper": 0.87,
+      "category": "扩展·原创幻想",
+      "description": "扩展主题（非原版资源）。独立绘制的主题视觉效果，不是从游戏提取的原版素材。"
+    },
+    {
+      "id": "builtin.theme.40",
+      "name": "黄金星尘",
+      "style": "star",
+      "color": "#FFD26E",
+      "secondary": "#FFF4B8",
+      "shape": "star",
+      "width": 12,
+      "life": 450,
+      "glow": 0.8,
+      "particles": 1.1,
+      "particleLife": 900,
+      "particleSize": 5,
+      "speed": 40,
+      "gravity": 25,
+      "spin": 75,
+      "core": 0.18,
+      "taper": 0.87,
+      "category": "扩展·原创幻想",
+      "description": "扩展主题（非原版资源）。独立绘制的主题视觉效果，不是从游戏提取的原版素材。"
+    },
+    {
+      "id": "builtin.theme.41",
+      "name": "月影弯刃",
+      "style": "neon",
+      "color": "#C4C2FF",
+      "secondary": "#FFFFE5",
+      "shape": "crescent",
+      "width": 12,
+      "life": 450,
+      "glow": 0.8,
+      "particles": 1.1,
+      "particleLife": 900,
+      "particleSize": 5,
+      "speed": 40,
+      "gravity": 25,
+      "spin": 75,
+      "core": 0.12,
+      "taper": 0.87,
+      "category": "扩展·原创幻想",
+      "description": "扩展主题（非原版资源）。独立绘制的主题视觉效果，不是从游戏提取的原版素材。",
+      "layers": [
+        {
+          "color": "primary",
+          "width": 3.5,
+          "opacity": 0.06
+        },
+        {
+          "color": "secondary",
+          "width": 1.8,
+          "opacity": 0.24
+        },
+        {
+          "color": "primary",
+          "width": 0.85,
+          "opacity": 0.95
+        }
+      ]
+    },
+    {
+      "id": "builtin.theme.42",
+      "name": "流光双刃",
+      "style": "ribbon",
+      "color": "#84EADD",
+      "secondary": "#F3A7EC",
+      "shape": "spark",
+      "width": 12,
+      "life": 450,
+      "glow": 0.8,
+      "particles": 1.1,
+      "particleLife": 900,
+      "particleSize": 5,
+      "speed": 40,
+      "gravity": 25,
+      "spin": 75,
+      "core": 0.18,
+      "taper": 0.87,
+      "category": "扩展·原创幻想",
+      "description": "扩展主题（非原版资源）。独立绘制的主题视觉效果，不是从游戏提取的原版素材。",
+      "layers": [
+        {
+          "color": "primary",
+          "width": 1.5,
+          "opacity": 0.17
+        },
+        {
+          "color": "primary",
+          "width": 0.65,
+          "opacity": 0.85,
+          "offset": -3,
+          "wave": 1.8,
+          "frequency": 0.9
+        },
+        {
+          "color": "secondary",
+          "width": 0.55,
+          "opacity": 0.85,
+          "offset": 3,
+          "wave": -1.5,
+          "frequency": 0.9
+        }
+      ]
+    },
+    {
+      "id": "builtin.theme.43",
+      "name": "霓虹脉冲",
+      "style": "neon",
+      "color": "#6DEBFF",
+      "secondary": "#F39BFF",
+      "shape": "diamond",
+      "width": 12,
+      "life": 450,
+      "glow": 0.8,
+      "particles": 1.1,
+      "particleLife": 900,
+      "particleSize": 5,
+      "speed": 40,
+      "gravity": 25,
+      "spin": 75,
+      "core": 0.12,
+      "taper": 0.87,
+      "category": "扩展·原创幻想",
+      "description": "扩展主题（非原版资源）。独立绘制的主题视觉效果，不是从游戏提取的原版素材。",
+      "layers": [
+        {
+          "color": "primary",
+          "width": 3.5,
+          "opacity": 0.06
+        },
+        {
+          "color": "secondary",
+          "width": 1.8,
+          "opacity": 0.24
+        },
+        {
+          "color": "primary",
+          "width": 0.85,
+          "opacity": 0.95
+        }
+      ]
+    },
+    {
+      "id": "builtin.theme.44",
+      "name": "日落霞光",
+      "style": "ribbon",
+      "color": "#FFB778",
+      "secondary": "#D39BF9",
+      "shape": "petal",
+      "width": 12,
+      "life": 450,
+      "glow": 0.8,
+      "particles": 1.1,
+      "particleLife": 1200,
+      "particleSize": 6,
+      "speed": 40,
+      "gravity": 45,
+      "spin": 160,
+      "core": 0.18,
+      "taper": 0.87,
+      "category": "扩展·原创幻想",
+      "description": "扩展主题（非原版资源）。独立绘制的主题视觉效果，不是从游戏提取的原版素材。",
+      "layers": [
+        {
+          "color": "primary",
+          "width": 1.5,
+          "opacity": 0.17
+        },
+        {
+          "color": "primary",
+          "width": 0.65,
+          "opacity": 0.85,
+          "offset": -3,
+          "wave": 1.8,
+          "frequency": 0.9
+        },
+        {
+          "color": "secondary",
+          "width": 0.55,
+          "opacity": 0.85,
+          "offset": 3,
+          "wave": -1.5,
+          "frequency": 0.9
+        }
+      ]
+    },
+    {
+      "id": "builtin.theme.45",
+      "name": "深海荧光",
+      "style": "neon",
+      "color": "#51D5DC",
+      "secondary": "#9DEAF1",
+      "shape": "bubble",
+      "width": 12,
+      "life": 450,
+      "glow": 0.8,
+      "particles": 1.1,
+      "particleLife": 900,
+      "particleSize": 5,
+      "speed": 40,
+      "gravity": 25,
+      "spin": 75,
+      "core": 0.12,
+      "taper": 0.87,
+      "category": "扩展·原创幻想",
+      "description": "扩展主题（非原版资源）。独立绘制的主题视觉效果，不是从游戏提取的原版素材。",
+      "layers": [
+        {
+          "color": "primary",
+          "width": 3.5,
+          "opacity": 0.06
+        },
+        {
+          "color": "secondary",
+          "width": 1.8,
+          "opacity": 0.24
+        },
+        {
+          "color": "primary",
+          "width": 0.85,
+          "opacity": 0.95
+        }
+      ]
+    },
+    {
+      "id": "builtin.theme.46",
+      "name": "翡翠流萤",
+      "style": "star",
+      "color": "#92F3C6",
+      "secondary": "#FFFCA4",
+      "shape": "circle",
+      "width": 12,
+      "life": 450,
+      "glow": 0.8,
+      "particles": 1.1,
+      "particleLife": 900,
+      "particleSize": 5,
+      "speed": 40,
+      "gravity": 25,
+      "spin": 75,
+      "core": 0.18,
+      "taper": 0.87,
+      "category": "扩展·原创幻想",
+      "description": "扩展主题（非原版资源）。独立绘制的主题视觉效果，不是从游戏提取的原版素材。"
+    },
+    {
+      "id": "builtin.theme.47",
+      "name": "紫电游龙",
+      "style": "lightning",
+      "color": "#B795FF",
+      "secondary": "#F3D1FF",
+      "shape": "spark",
+      "width": 8,
+      "life": 260,
+      "glow": 0.8,
+      "particles": 0.5,
+      "particleLife": 900,
+      "particleSize": 3,
+      "speed": 40,
+      "gravity": 25,
+      "spin": 75,
+      "core": 0.18,
+      "taper": 0.87,
+      "category": "扩展·原创幻想",
+      "description": "扩展主题（非原版资源）。独立绘制的主题视觉效果，不是从游戏提取的原版素材。"
+    },
+    {
+      "id": "builtin.theme.48",
+      "name": "白金剑气",
+      "style": "blade",
+      "color": "#FFF2CE",
+      "secondary": "#FFFFFF",
+      "shape": "spark",
+      "width": 12,
+      "life": 450,
+      "glow": 0.8,
+      "particles": 1.1,
+      "particleLife": 900,
+      "particleSize": 5,
+      "speed": 40,
+      "gravity": 25,
+      "spin": 75,
+      "core": 0.18,
+      "taper": 0.87,
+      "category": "扩展·原创幻想",
+      "description": "扩展主题（非原版资源）。独立绘制的主题视觉效果，不是从游戏提取的原版素材。"
+    },
+    {
+      "id": "builtin.theme.49",
+      "name": "赤红风暴",
+      "style": "ribbon",
+      "color": "#FF6685",
+      "secondary": "#FFC1A2",
+      "shape": "diamond",
+      "width": 12,
+      "life": 450,
+      "glow": 0.8,
+      "particles": 1.1,
+      "particleLife": 900,
+      "particleSize": 5,
+      "speed": 40,
+      "gravity": 25,
+      "spin": 75,
+      "core": 0.18,
+      "taper": 0.87,
+      "category": "扩展·原创幻想",
+      "description": "扩展主题（非原版资源）。独立绘制的主题视觉效果，不是从游戏提取的原版素材。",
+      "layers": [
+        {
+          "color": "primary",
+          "width": 1.5,
+          "opacity": 0.17
+        },
+        {
+          "color": "primary",
+          "width": 0.65,
+          "opacity": 0.85,
+          "offset": -3,
+          "wave": 1.8,
+          "frequency": 0.9
+        },
+        {
+          "color": "secondary",
+          "width": 0.55,
+          "opacity": 0.85,
+          "offset": 3,
+          "wave": -1.5,
+          "frequency": 0.9
+        }
+      ]
+    },
+    {
+      "id": "builtin.theme.50",
+      "name": "梦幻纸片",
+      "style": "rainbow",
+      "color": "#EEA7FF",
+      "secondary": "#FFF3A7",
+      "shape": "square",
+      "width": 12,
+      "life": 450,
+      "glow": 0.8,
+      "particles": 1.1,
+      "particleLife": 900,
+      "particleSize": 5,
+      "speed": 40,
+      "gravity": 25,
+      "spin": 75,
+      "core": 0.18,
+      "taper": 0.87,
+      "category": "扩展·原创幻想",
+      "description": "扩展主题（非原版资源）。独立绘制的主题视觉效果，不是从游戏提取的原版素材。",
+      "layers": [
+        {
+          "color": "rainbow",
+          "width": 1.5,
+          "opacity": 0.17
+        },
+        {
+          "color": "primary",
+          "width": 0.65,
+          "opacity": 0.85,
+          "offset": -3,
+          "wave": 1.8,
+          "frequency": 0.9
+        },
+        {
+          "color": "secondary",
+          "width": 0.55,
+          "opacity": 0.85,
+          "offset": 3,
+          "wave": -1.5,
+          "frequency": 0.9
+        }
+      ],
+      "palette": [
+        "#FF7C9D",
+        "#FFB66D",
+        "#FFF083",
+        "#8CE5BA",
+        "#80CDFF",
+        "#B99CFF",
+        "#EF9CDB"
+      ]
+    },
+    {
+      "id": "builtin.theme.51",
+      "name": "彩色音符",
+      "style": "rainbow",
+      "color": "#A8B8FF",
+      "secondary": "#FFD0FB",
+      "shape": "note",
+      "width": 12,
+      "life": 450,
+      "glow": 0.8,
+      "particles": 1.1,
+      "particleLife": 900,
+      "particleSize": 7,
+      "speed": 20,
+      "gravity": -25,
+      "spin": 15,
+      "core": 0.18,
+      "taper": 0.87,
+      "category": "扩展·原创幻想",
+      "description": "扩展主题（非原版资源）。独立绘制的主题视觉效果，不是从游戏提取的原版素材。",
+      "layers": [
+        {
+          "color": "rainbow",
+          "width": 1.5,
+          "opacity": 0.17
+        },
+        {
+          "color": "primary",
+          "width": 0.65,
+          "opacity": 0.85,
+          "offset": -3,
+          "wave": 1.8,
+          "frequency": 0.9
+        },
+        {
+          "color": "secondary",
+          "width": 0.55,
+          "opacity": 0.85,
+          "offset": 3,
+          "wave": -1.5,
+          "frequency": 0.9
+        }
+      ],
+      "palette": [
+        "#FF7C9D",
+        "#FFB66D",
+        "#FFF083",
+        "#8CE5BA",
+        "#80CDFF",
+        "#B99CFF",
+        "#EF9CDB"
+      ]
+    },
+    {
+      "id": "builtin.theme.52",
+      "name": "春日花园",
+      "style": "ribbon",
+      "color": "#A7E8B1",
+      "secondary": "#FFAFCF",
+      "shape": "flower",
+      "width": 12,
+      "life": 450,
+      "glow": 0.8,
+      "particles": 1.1,
+      "particleLife": 900,
+      "particleSize": 5,
+      "speed": 40,
+      "gravity": 25,
+      "spin": 75,
+      "core": 0.18,
+      "taper": 0.87,
+      "category": "扩展·原创幻想",
+      "description": "扩展主题（非原版资源）。独立绘制的主题视觉效果，不是从游戏提取的原版素材。",
+      "layers": [
+        {
+          "color": "primary",
+          "width": 1.5,
+          "opacity": 0.17
+        },
+        {
+          "color": "primary",
+          "width": 0.65,
+          "opacity": 0.85,
+          "offset": -3,
+          "wave": 1.8,
+          "frequency": 0.9
+        },
+        {
+          "color": "secondary",
+          "width": 0.55,
+          "opacity": 0.85,
+          "offset": 3,
+          "wave": -1.5,
+          "frequency": 0.9
+        }
+      ]
+    },
+    {
+      "id": "builtin.theme.53",
+      "name": "紫晶碎刃",
+      "style": "neon",
+      "color": "#D1A7FF",
+      "secondary": "#F3CEFF",
+      "shape": "polygon",
+      "width": 12,
+      "life": 450,
+      "glow": 0.8,
+      "particles": 1.1,
+      "particleLife": 900,
+      "particleSize": 5,
+      "speed": 40,
+      "gravity": 25,
+      "spin": 75,
+      "core": 0.12,
+      "taper": 0.87,
+      "category": "扩展·原创幻想",
+      "description": "扩展主题（非原版资源）。独立绘制的主题视觉效果，不是从游戏提取的原版素材。",
+      "layers": [
+        {
+          "color": "primary",
+          "width": 3.5,
+          "opacity": 0.06
+        },
+        {
+          "color": "secondary",
+          "width": 1.8,
+          "opacity": 0.24
+        },
+        {
+          "color": "primary",
+          "width": 0.85,
+          "opacity": 0.95
+        }
+      ],
+      "polygon": [
+        0,
+        -1,
+        1,
+        -0.2,
+        0.6,
+        0.9,
+        -0.6,
+        0.8,
+        -1,
+        -0.3
+      ]
+    },
+    {
+      "id": "builtin.theme.54",
+      "name": "宇宙星河",
+      "style": "comet",
+      "color": "#A9B1FF",
+      "secondary": "#FFD5ED",
+      "shape": "star",
+      "width": 12,
+      "life": 450,
+      "glow": 0.8,
+      "particles": 1.1,
+      "particleLife": 900,
+      "particleSize": 5,
+      "speed": 40,
+      "gravity": 25,
+      "spin": 75,
+      "core": 0.18,
+      "taper": 0.87,
+      "category": "扩展·原创幻想",
+      "description": "扩展主题（非原版资源）。独立绘制的主题视觉效果，不是从游戏提取的原版素材。"
+    }
+  ]
+}
